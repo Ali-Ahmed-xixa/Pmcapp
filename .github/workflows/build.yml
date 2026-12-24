@@ -19,3 +19,4 @@ jobs:
         with:
           name: pmc-companion-apk
           path: android-companion/app/build/outputs/apk/debug/app-debug.apk
+          
