@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: unzip -o PMC-Companion-Android-Connected-Source-v1_2_2.zip
+      - run: unzip -o PMC-Companion-Android-Connected-Source-v1.2.zip
       - run: gradle assembleDebug
         working-directory: android-companion
       - uses: actions/upload-artifact@v4
